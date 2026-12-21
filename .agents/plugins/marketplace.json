@@ -1,0 +1,17 @@
+{
+  "name": "coevolve",
+  "plugins": [
+    {
+      "name": "coevolve",
+      "source": {
+        "source": "local",
+        "path": "./plugins/coevolve"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "coevolve",
+  "version": "0.1.0",
+  "description": "Initialize, diagnose, and progressively migrate projects toward evidence-driven human-AI co-evolution.",
+  "interface": {
+    "displayName": "Coevolve"
+  }
+}
