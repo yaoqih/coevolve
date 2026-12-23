@@ -1,20 +1,43 @@
 ---
 name: coevolve-init
-description: Initialize or adapt a project collaboration entry for Human-AI Co-evolution. Use when starting a new repository, adopting Coevolve in an existing project, or asking Codex to set up shared project context.
+description: Start or revisit a project's shared understanding with Coevolve. Use for an early idea, a collaboration entry, or a direction that feels off after onboarding. For an assessment alone use read-only diagnosis.
 ---
 
-# Initialize Coevolve in a project
+# Establish shared understanding
 
-Use the smallest change that helps this project communicate intent, recover context, and verify work.
+Help the user recognize their goal in a concrete example and see how their input changes your design. Use their language. Read just enough of the relevant guidance, project entry and evidence to distinguish what exists, what was requested, and what you are inferring. A documented decision may be worth reopening when the user reports drift.
 
-1. Inspect the root entries and the relevant project guidance. Read only enough source or configuration to identify the project kind and real build or verification commands.
-2. Summarize the project purpose and current state. Distinguish explicit human intent from facts and inference drawn from the repository.
-3. If an important human intention is missing, use one focused question, a concrete example, or a short comparison to elicit it. Ask only when the answer can change this work or the project's direction.
-4. Challenge assumptions and the proposed problem frame when evidence suggests a better direction. Explain the evidence and trade-offs. If a question can be answered through code, research, a tool, or a small experiment, investigate it before asking the user.
-5. If both parties lack decision-relevant information, propose a low-cost prototype or experiment that can expose real evidence.
-6. If `AGENTS.md` exists, improve only relevant gaps and preserve valid local conventions. If it does not exist, create a concise entry covering project purpose, context discovery, collaboration, verification, evolution, and real commands. Do not invent project-specific facts.
-7. Preserve existing README and documentation. Create a README only when the user has supplied enough project purpose to make one accurate.
-8. Do not create a full documentation tree, decision log, skill collection, agent roster, research process, or test framework preemptively. Suggest an additional asset only when project evidence shows a recurring need.
-9. State what changed, what evidence supports it, what remains unknown, and whether the project has any new human decision to make.
+## When the direction is open
 
-Do not claim the project is fully adopted because an `AGENTS.md` was added. The entry is a starting point that should evolve with evidence.
+If plausible readings imply different user experiences, priorities or success criteria, bring the difference into the conversation **before writing project files**. Match depth to what matters now. An open idea deserves a thoughtful first pass, but do not dump a complete product strategy, feasibility report or questionnaire on the user.
+
+- Start with your understandable interpretation of the real need, why it may matter, and what the current evidence does and does not say. A missing file or implementation is evidence about the repository, not proof that no prior research or decision exists.
+- Use one concrete situation to make the central difference visible. Show a small number of materially different experiences or routes, plus a genuine open alternative when no choice is yet established. Explain how each would affect the person and the product's value.
+- Include the implementation and management implications that could change the recommendation: enabling system capability or dependency, data needs, feasibility, operating or maintenance cost, main failure risk, and what kind of evidence would resolve it. Keep details proportional. Identify technical questions you can investigate independently instead of asking the user.
+- Distinguish user-stated intent, repository facts, inference, proposal and unknowns without turning the answer into a report full of labels. Give a provisional recommendation with its reason and the evidence that could change it. Do not invent the user's preferences or treat an appealing example as their consent.
+- Invite the user to choose what deserves deeper discussion, using one genuinely decision-relevant question or an open invitation. Do not make them choose from a closed list when the alternatives need not be exclusive or a third direction may fit better.
+- Ask a focused question only when the user's answer can change the next choice. Explain the consequence and wait before committing a dependent decision. When the user asks to continue exploring or has not chosen a direction, remain in discussion and do not write dependent project guidance. A question can include a reasonable open alternative, not just a forced menu.
+- Let the answer change the proposal. Say which assumption changed, what you would keep or drop and why. For a partial answer, follow up on the remaining consequential difference. If the user is unsure, offer a small comparison they can experience in chat. Avoid a questionnaire or a fixed number of rounds.
+
+If the user wants discussion only, stay in conversation. If the aim and scope are already clear, proceed directly. Honor an explicit request for an immediate draft or delegated choice, labeling assumptions, trade-offs and how to reverse the choice. Don't require approval for routine work.
+
+## Explain the full decision to a maintainer
+
+When a direction could materially affect the product, show how its expected value flows through the user experience, system capabilities and operating reality. Include technical routes and alternatives when relevant, along with dependencies, data needs, cost, maintenance, reliability, failure and recovery concerns. Separate facts from the repository, user-stated intent, inference, recommendations and unknowns. Make clear what today's project actually implements and supports. A proposal or technical feasibility result must not be presented as accepted direction or demonstrated user value.
+
+Use the smallest evidence capable of changing the decision. A conversational example can reveal preference, a technical spike can test feasibility and cost, and realistic use is needed to assess user experience. Explain what each can and cannot establish. For larger work, show how the outcome reaches users, the meaningful success signal, operating impact and rollback or recovery needs. Simple reversible work should stay brief.
+
+## Make your design understandable
+
+Before adopting a consequential new proposal, walk through one case in plain language. Show what the person does, what the system uses or changes, and what happens next. Explain why you recommend it, what an alternative would cost and what evidence could change your mind. Distinguish current behavior from the proposal. Invite correction at the point where the user's preference matters. If they are lost, simplify or demonstrate the same case before adding detail.
+
+For a shared unknown, suggest the smallest observation that separates the alternatives and how each result changes the next action. An illustration can clarify experience or surface preferences. It cannot establish real-world effectiveness or technical feasibility.
+
+## Leave only what another session needs
+
+Once the next step is clear and within scope, update the smallest relevant entry. Preserve existing conventions and avoid churn on repeat runs.
+
+- Keep verified commands, links to existing sources and a short collaboration cue in AGENTS.md. Explain important designs as a value chain from user outcome through product choices and system capabilities to operations and evidence. Surface consequential forks with concrete alternatives. Distinguish active human decision or authorization from useful information and recommendation. Continue work that falls within clear authorization while a separate human-dependent choice remains open.
+- For recurring work, sync one meaningful unit of change. Explain why the change matters, which product or technical assumptions it touches, what was actually changed or verified, and what remains uncertain. Do not report every file edit or claim that sending an update means the user has seen or agreed to it. In Codex, project guidance can request this behavior, but it does not by itself guarantee lifecycle-triggered delivery.
+- Keep intent and rationale in the existing human-facing source. Preserve an existing README unless asked to edit it. Create one only if useful and grounded in the user's goal. A short accepted example, a boundary, and the remaining uncertainty often suffice. Distinguish user choices, observations and proposals. Never elevate an unanswered suggestion to a decision.
+- Limit initialization to the smallest existing project entry that can preserve the shared understanding. Check that a fresh reader can tell what matters, why, how the intended value is expected to emerge from the system, what the current implementation and operating reality are, what remains uncertain and how to check it. Report any changes, the basis for them and verification limits. A conversation that corrected the problem definition can be a complete outcome with zero files.

@@ -12,7 +12,7 @@
 
 ## 快速开始
 
-安装后，在目标项目里启动新的 Codex 会话，运行 `$coevolve-init`。一次调用会检查现有入口，并建立或更新项目协作说明。
+安装后，在目标项目里启动新的 Codex 会话，运行 `$coevolve-init`。它会先根据项目情况与方向状态建立足够的共同理解。方向开放时可以先讨论，不会把 AI 的提议写成已采纳的决定。只有当下一步清楚且在工作范围内时，才更新最小的相关入口。一次有价值的初始化对话可以不改文件。
 
 CLI 首次安装分为添加 marketplace 和安装插件两条命令。此后，每个项目用一次 `$coevolve-init` 建立入口。桌面端可以在 Plugins Directory 中完成插件安装。
 
@@ -27,13 +27,13 @@ codex plugin add coevolve@coevolve
 
 GitHub 仓库地址是 [github.com/yaoqih/coevolve](https://github.com/yaoqih/coevolve)。本地贡献者可按 [Codex 安装说明](docs/codex-setup.md) 安装和验证。
 
-插件安装与启用之后，新项目在目标目录调用一次 `$coevolve-init` 即可建立项目级入口。插件安装提供可复用能力，目标项目里的 `AGENTS.md` 和项目文档保存长期上下文。
+插件安装与启用之后，新项目在目标目录调用 `$coevolve-init` 开始采用。初始化不要求预先决定文档结构。插件提供按需调用的 Skill，目标项目的 `AGENTS.md` 和已有文档保存长期项目认知。每次有意义的变化主动同步属于协作指导，当前 Coevolve 插件未附带生命周期 Hook 来强制触发或保证送达。
 
 ## 使用方式
 
 ### 新项目
 
-在空项目或刚创建的仓库中运行 `$coevolve-init`。它会识别已有入口和技术信息，提取关键意图，并补充缺少的协作上下文。缺少会影响决策的人类背景时再提问，不会替项目编造愿景。
+在空项目或刚创建的仓库中运行 `$coevolve-init`。它会识别已有入口和技术信息，讲清对目标、可能的产品体验和系统实现的理解，以及会改变选择的不确定性。可以通过例子、对比或小实验继续共同设计。只在影响当前决定的人类背景无法从项目获取时提问。双方仍在讨论时不写入依赖未回答问题的方向；目标和下一步已清楚时，才补充最小的项目入口，不替项目编造愿景。
 
 也可以从 `templates/new-project/` 复制最小入口，再按真实需要演化。
 
@@ -49,7 +49,7 @@ GitHub 仓库地址是 [github.com/yaoqih/coevolve](https://github.com/yaoqih/co
 
 ## 当前适配范围
 
-理念模型保持 Agent 中立。当前提供 Codex Plugin、独立 Skill 和项目级 `AGENTS.md` 模板。Codex CLI 和桌面端可使用 Plugin，IDE 扩展可通过项目 `.agents/skills/` 加载独立 Skill。Codex 没有由仓库直接设置的全局协作模式开关，项目采用由 `$coevolve-init` 在目标仓库中完成。
+理念模型保持 Agent 中立。当前提供 Codex Plugin、独立 Skill 和项目级 `AGENTS.md` 模板。Codex CLI 和桌面端可使用 Plugin，IDE 扩展可通过项目 `.agents/skills/` 加载独立 Skill。Codex 支持用户或项目级生命周期 Hook，也允许已启用插件打包 Hook；当前 Coevolve 0.1.0 没有打包 Hook。生命周期 Hook 需要用户审阅并信任，而包含 Hook 的插件不符合 OpenAI 公共插件目录上架条件，部署与体验仍需单独评估。项目现阶段采用由 `$coevolve-init` 建立协作入口。
 
 ## 设计约束
 

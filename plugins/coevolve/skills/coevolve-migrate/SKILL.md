@@ -9,8 +9,8 @@ description: Apply selected, reviewable Coevolve improvements to an existing pro
 2. Derive scope from the user's explicit request and the current diagnosis. If the user authorized applying the diagnosed low-risk recommendations, implement the clear, reversible changes without an extra confirmation turn.
 3. If the user asked only for a migration proposal, show a proposed patch or plan without applying it.
 4. Inspect the exact files to be changed, including nested `AGENTS.md` files and relevant project policy.
-5. Make the smallest targeted update that addresses the selected friction. Preserve unrelated conventions, commands, and project structure.
-6. Ask only when existing instructions conflict, several paths depend on a human value choice, or the action has high or hard-to-reverse consequences. Explain the specific unresolved choice.
-7. Show the changed files and summarize expected value, evidence, verification, and remaining uncertainty.
+5. Make the smallest targeted update that addresses the selected friction. Preserve unrelated conventions, commands, and project structure. For a substantial change, explain the value chain from user outcome through product behavior, system capability and operating impact, as relevant. Compare technical routes only when the choice can change cost, reliability, privacy, maintenance or reversibility.
+6. Separate information from decision and authorization. Independently research and verify technical questions within scope. Invite human input where missing intent or value judgment could change the route. Wait before crossing a consequential unresolved choice or authority boundary. Continue authorized work that does not depend on that choice.
+7. Sync meaningful changes, not each edit. Show the expected impact before a consequential change when there is a useful opportunity to steer. Afterward report actual outcome and evidence. Show changed sources and limits, including what remains planned, unverified or still requires a decision. Never imply a report itself grants approval.
 
 Do not change permissions, production behavior, release automation, or external integrations as part of a generic collaboration migration. Do not bulk-rewrite documentation or delete project assets.
