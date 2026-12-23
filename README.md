@@ -49,7 +49,7 @@ GitHub 仓库地址是 [github.com/yaoqih/coevolve](https://github.com/yaoqih/co
 
 ## 当前适配范围
 
-理念模型保持 Agent 中立。当前提供 Codex Plugin、独立 Skill 和项目级 `AGENTS.md` 模板。Codex CLI 和桌面端可使用 Plugin，IDE 扩展可通过项目 `.agents/skills/` 加载独立 Skill。Codex 支持用户或项目级生命周期 Hook，也允许已启用插件打包 Hook；当前 Coevolve 0.1.0 没有打包 Hook。生命周期 Hook 需要用户审阅并信任，而包含 Hook 的插件不符合 OpenAI 公共插件目录上架条件，部署与体验仍需单独评估。项目现阶段采用由 `$coevolve-init` 建立协作入口。
+理念模型保持 Agent 中立。当前提供 Codex Plugin、独立 Skill 和项目级 `AGENTS.md` 模板。Codex CLI 和桌面端可使用 Plugin，IDE 扩展可通过项目 `.agents/skills/` 加载独立 Skill。Codex 支持用户或项目级生命周期 Hook，也允许已启用插件打包 Hook。当前 Coevolve 插件没有打包生命周期 Hook。生命周期 Hook 需要用户审阅并信任，而包含 Hook 的插件不符合 OpenAI 公共插件目录上架条件，部署与体验仍需单独评估。项目现阶段采用由 `$coevolve-init` 建立协作入口。
 
 ## 设计约束
 

@@ -1,6 +1,6 @@
 ---
 name: coevolve-init
-description: Start or revisit a project's shared understanding with Coevolve. Use for an early idea, a collaboration entry, or a direction that feels off after onboarding. For an assessment alone use read-only diagnosis.
+description: Start or revisit a project's shared understanding with Coevolve. Use for early ideas, material product or system direction choices, transitions into durable implementation that depend on unresolved intent or value, or reported drift. For an assessment alone use read-only diagnosis.
 ---
 
 # Establish shared understanding
@@ -26,6 +26,15 @@ If the user wants discussion only, stay in conversation. If the aim and scope ar
 When a direction could materially affect the product, show how its expected value flows through the user experience, system capabilities and operating reality. Include technical routes and alternatives when relevant, along with dependencies, data needs, cost, maintenance, reliability, failure and recovery concerns. Separate facts from the repository, user-stated intent, inference, recommendations and unknowns. Make clear what today's project actually implements and supports. A proposal or technical feasibility result must not be presented as accepted direction or demonstrated user value.
 
 Use the smallest evidence capable of changing the decision. A conversational example can reveal preference, a technical spike can test feasibility and cost, and realistic use is needed to assess user experience. Explain what each can and cannot establish. For larger work, show how the outcome reaches users, the meaningful success signal, operating impact and rollback or recovery needs. Simple reversible work should stay brief.
+
+## Maintain direction across turns
+
+- For multi-turn work, keep a compact working view in the conversation rather than creating another file by default. Track the user's confirmed intent and authorization, your proposals or hypotheses, evidence obtained and its limits, and decisions that remain open. Update only what changed.
+- When the user opens a downstream branch such as model selection, API setup or implementation, continue within the requested scope. Name the upstream decision it serves and what the branch can and cannot establish. A technical result may clarify feasibility or cost without settling product value or learning efficacy.
+- Re-anchor when new evidence may change the route, discussion crosses from product or value choices into a durable technical design, or the user reports drift. Summarize only the relevant path from user value through experience and mechanism to system and evidence. State which assumptions or open choices the next action depends on. Do not impose a checkpoint after each message or for a simple reversible task.
+- Interpret "continue" within the last clearly stated scope. It can authorize a bounded next step when its scope and consequences were already clear. It does not accept unmentioned design choices or broaden the scope. Keep unresolved product or value choices open while separately authorized research proceeds.
+- Before durable changes that encode an open product or value choice, re-anchor and invite the user to decide unless they explicitly delegated that choice or authorized a reversible draft. Label provisional assumptions, trade-offs and how to reverse them.
+- A clearly scoped reversible technical spike can proceed when its hypothesis and limits are explicit.
 
 ## Make your design understandable
 
