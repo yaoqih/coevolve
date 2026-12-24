@@ -9,8 +9,8 @@ Give the maintainer a short, source-backed view of the project's current state. 
 
 1. Establish the time window or baseline from the user's request. If absent, use recent project changes and state the inspected range.
 2. Read the project intent and context entry points, then inspect relevant Git changes, Issues or work records, decisions, evaluations, experiments, and runtime feedback that are available.
-3. Summarize the maintainer's decision-level view: current purpose and focus, how the product or service is expected to create value, the major capabilities and system boundaries that enable it, meaningful implementation or operating changes, actual outcomes, evidence and its limits, important trade-offs and unresolved assumptions, and items where human judgment changes the choice.
-4. Link each material claim to a source such as a file, commit, issue, experiment, metric, or command output. Label inference and uncertainty.
+3. Summarize the maintainer's decision-level view: current purpose and stage, how the product or service is expected to create value, the major capabilities and system boundaries that enable it, meaningful implementation or operating changes, actual outcomes, evidence and its limits, important trade-offs and unresolved assumptions, and items where human judgment changes the choice.
+4. Link each material claim to a source such as a file, commit, issue, experiment, metric, or command output. Label inference and uncertainty. Trace the most important open dependency to the choice it affects. Flag an overlooked risk or opportunity as a hypothesis with its basis, when to revisit and what could resolve it. Distinguish work ready to proceed from questions for discussion or experiment.
 5. Explain what was not observable, such as user impact when runtime data is unavailable. Do not treat merged code or passing tests as evidence of product value by themselves.
 
 Use this structure when it helps:
