@@ -16,6 +16,8 @@
 
 CLI 首次安装分为添加 marketplace 和安装插件两条命令。此后，每个项目用一次 `$coevolve-init` 建立入口。桌面端可以在 Plugins Directory 中完成插件安装。
 
+更新已安装的 CLI 插件时，运行 `codex plugin marketplace upgrade coevolve`。有意义的工作告一段落时，AI 会推荐当前最值得推进的一项工作并说明理由；若它需要你判断或授权，会指出具体事项。
+
 现有项目可运行 `$coevolve-diagnose` 做独立诊断。需要同步近期变化时运行 `$coevolve-brief`。运行 `$coevolve-migrate` 时，可基于已有诊断或对当前范围的调查推进改动。
 
 远程仓库地址确定并发布后，Codex CLI 用户可这样安装：

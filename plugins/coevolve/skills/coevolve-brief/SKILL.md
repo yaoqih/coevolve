@@ -28,3 +28,5 @@ Use this structure when it helps:
 Keep this to a useful overview and link to deeper source material. Mention architecture, data flow, dependency, cost, reliability, privacy or recovery only when the task and available evidence make them relevant. Separate implemented behavior from planned design, and distinguish observation from inference or recommendation. If the user may not know an important technical choice, explain what changes for the product and why before expanding into implementation detail. Treat value as unproven when only code or unit tests are available.
 
 Omit empty sections. When there are no meaningful changes in the inspected range, say so and list the sources checked.
+
+Conclude with the single next activity most worth doing now, based on the goal, dependencies, evidence and cost, and briefly explain why. Name any human decision or authorization it needs. If no worthwhile next step is clear, say the project can wait or the review is complete. A recommendation does not authorize action.
